@@ -20,6 +20,7 @@ Daftar script aktif di `plugins/Kite/scripts/`.
 |---|---|---|
 | `autorespawn.kite.kts` | Auto-respawn instan (skip death screen tanpa cancel `PlayerDeathEvent`, 1 tick via `EntityScheduler`) | `/kite reload autorespawn` |
 | `joinquit.kite.kts` | Pesan join, new player, dan quit custom style NervaSMP (mengosongkan pesan default tanpa cancel event) | `/kite reload joinquit` |
+| `autobroadcast.kite.kts` | Auto broadcast FIFO tiap 2 menit dari `data/autobroadcast/messages.yml` | `/kite reload autobroadcast` |
 | `buyclaim.kite.kts` | `/buyclaim` GUI + PlaceholderAPI `%claimblocks_*%` | `/kite reload buyclaim` |
 | `clan/` | Sistem clan lengkap (SQLite, GUI, PAPI `%clan_*%`) | `/kite reload clan` |
 | `chatformatter/` | Formatter chat (`AsyncChatEvent`) | `/kite reload chatformatter` |
