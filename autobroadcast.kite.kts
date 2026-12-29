@@ -1,6 +1,7 @@
 import io.papermc.paper.threadedregions.scheduler.ScheduledTask
 import net.kyori.adventure.text.minimessage.MiniMessage
 import org.bukkit.Bukkit
+import org.bukkit.Sound
 import org.bukkit.configuration.file.YamlConfiguration
 import java.io.File
 
@@ -30,7 +31,11 @@ onLoad {
         if (Bukkit.getOnlinePlayers().isEmpty()) return@runAtFixedRate
         val msg = messages[fifoIndex % messages.size]
         fifoIndex = (fifoIndex + 1) % messages.size
-        Bukkit.broadcast(mm.deserialize(prefix + msg))
+        val component = mm.deserialize("\n" + prefix + msg + "\n ")
+        Bukkit.broadcast(component)
+        for (p in Bukkit.getOnlinePlayers()) {
+            p.playSound(p.location, Sound.ENTITY_PLAYER_LEVELUP, 0.7f, 1.2f)
+        }
     }, intervalTicks, intervalTicks)
 }
 
