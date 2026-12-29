@@ -10,12 +10,15 @@ onLoad {
     on<PlayerJoinEvent>(priority = EventPriority.HIGHEST) { event ->
         event.joinMessage(null)
         val p = event.player
-        val msg = if (!p.hasPlayedBefore()) {
+        val isNew = !p.hasPlayedBefore()
+        val msg = if (isNew) {
             "<aqua><bold>ɴᴇʀᴠᴀsᴍᴘ</bold></aqua> <dark_gray>┃</dark_gray> <gold>ᴡᴇʟᴄᴏᴍᴇ</gold> <dark_gray>»</dark_gray> <white>Selamat datang</white> <aqua>${p.name}</aqua> <gray>untuk pertama kalinya!</gray>"
         } else {
             "<aqua><bold>ɴᴇʀᴠᴀsᴍᴘ</bold></aqua> <dark_gray>┃</dark_gray> <green>+</green> <aqua>${p.name}</aqua> <gray>bergabung ke server.</gray>"
         }
-        Bukkit.broadcast(mm.deserialize(msg))
+        p.scheduler.runDelayed(plugin, {
+            Bukkit.broadcast(mm.deserialize(msg))
+        }, null, 10L)
     }
 
     on<PlayerQuitEvent>(priority = EventPriority.HIGHEST) { event ->
