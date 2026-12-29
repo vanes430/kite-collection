@@ -1,0 +1,28 @@
+# Konfigurasi paket Kite: essentials
+spawn:
+  world: worlds_spawn
+  x: 25.5
+  y: 55.0
+  z: 2.5
+  yaw: 90.014
+  pitch: 0.034
+
+home:
+  allowed-worlds:
+    - world
+    - world_nether
+    - world_the_end
+  name-regex: "^[a-z0-9]{1,10}$"
+  limits:
+    default: 3
+    epic: 6
+    legend: 9
+    mythic: 12
+    glory: 15
+
+tpa:
+  timeout-seconds: 30
+
+baltop:
+  cache-seconds: 60
+  per-page: 45

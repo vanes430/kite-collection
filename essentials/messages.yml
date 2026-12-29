@@ -1,0 +1,29 @@
+# Referensi pesan paket Kite: essentials (MiniMessage)
+prefixes:
+  broadcast: "<aqua><bold>ɴᴇʀᴠᴀsᴍᴘ</bold></aqua> <dark_gray>┃</dark_gray> <gold><bold>ᴘᴇɴɢᴜᴍᴜᴍᴀɴ</bold></gold>"
+  tpa: "<aqua><bold>ɴᴇʀᴠᴀsᴍᴘ</bold></aqua> <dark_gray>┃</dark_gray> <gold>ᴛᴘᴀ</gold> <dark_gray>»</dark_gray> "
+  pm: "<aqua><bold>ɴᴇʀᴠᴀsᴍᴘ</bold></aqua> <dark_gray>┃</dark_gray> <gold>ᴘᴍ</gold> <dark_gray>»</dark_gray> "
+  pay: "<aqua><bold>ɴᴇʀᴠᴀsᴍᴘ</bold></aqua> <dark_gray>┃</dark_gray> <gold>ᴘᴀʏ</gold> <dark_gray>»</dark_gray> "
+  balance: "<aqua><bold>ɴᴇʀᴠᴀsᴍᴘ</bold></aqua> <dark_gray>┃</dark_gray> <gold>ʙᴀʟᴀɴᴄᴇ</gold> <dark_gray>»</dark_gray> "
+  baltop: "<aqua><bold>ɴᴇʀᴠᴀsᴍᴘ</bold></aqua> <dark_gray>┃</dark_gray> <gold>ʙᴀʟᴛᴏᴘ</gold> <dark_gray>»</dark_gray> "
+  home: "<aqua><bold>ɴᴇʀᴠᴀsᴍᴘ</bold></aqua> <dark_gray>┃</dark_gray> <gold>ʜᴏᴍᴇ</gold> <dark_gray>»</dark_gray> "
+  spawn: "<aqua><bold>ɴᴇʀᴠᴀsᴍᴘ</bold></aqua> <dark_gray>┃</dark_gray> <gold>sᴘᴀᴡɴ</gold> <dark_gray>»</dark_gray> "
+
+broadcast:
+  title: "<aqua>ᴘᴇɴɢᴜᴍᴜᴍᴀɴ</aqua>"
+  usage: "<yellow>Penggunaan:</yellow> <white>/broadcast <pesan></white>"
+
+tpa:
+  sent: "<green>Permintaan teleport ke <white>{target}</white> terkirim! <gray>(30 detik)</gray>"
+  received: "<white>{player}</white> <gray>ingin teleport ke lokasi kamu. Ketik</gray> <green>/tpaccept</green> <gray>atau</gray> <red>/tpdeny</red>"
+  empty: "<red>Tidak ada permintaan teleport yang aktif.</red>"
+
+home:
+  saved: "<green>Home <white>{name}</white> berhasil disimpan di <aqua>{x}, {y}, {z}</aqua> <gray>({world})</gray>!</green>"
+  deleted: "<yellow>Home <white>{name}</white> berhasil dihapus.</yellow>"
+  limit-reached: "<red>Batas home kamu sudah penuh (<white>{count}/{max}</white>).</red>"
+  world-blocked: "<red>Tidak bisa set home di world <white>{world}</white>.</red>"
+
+spawn:
+  teleported: "<green>Berhasil teleport ke spawn!</green>"
+  respawn-set: "<green>Lokasi respawn diatur ke <white>{target}</white>!</green>"
