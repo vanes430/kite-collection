@@ -421,8 +421,8 @@ class ClanCommands(
             }
             notifyClan(
                 ownClan, "invite-joined-broadcast",
-                setOf(player.uniqueId.toString(), acceptedUuid!!),
-                "player" to acceptedName!!,
+                setOf(player.uniqueId.toString(), acceptedUuid),
+                "player" to acceptedName,
             )
             return
         }

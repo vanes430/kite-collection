@@ -86,7 +86,7 @@ class LbPageService {
     // Default setelah restart selalu alltime (dengan tag). State page hanya di memori,
     // jadi teks page terakhir di file tidak dipertahankan lintas restart.
     fun resetAllToAlltime() {
-        val plugin = FancyHolograms.get() ?: return
+        val plugin = FancyHolograms.get()
         for ((name, board) in boards) {
             val holo = plugin.hologramManager.getHologram(name).orElse(null) ?: continue
             val data = holo.data as? TextHologramData ?: continue

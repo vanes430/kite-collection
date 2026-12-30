@@ -30,6 +30,7 @@ val BUYCLAIM_SLOTS = mapOf(11 to 10, 13 to 100, 15 to 1000)
 fun bcColor(text: String): Component =
     LegacyComponentSerializer.legacyAmpersand().deserialize(text).decoration(TextDecoration.ITALIC, false)
 
+@Suppress("DEPRECATION")
 fun bcEconomy(): Economy? =
     Bukkit.getServicesManager().getRegistration(Economy::class.java)?.provider
 
